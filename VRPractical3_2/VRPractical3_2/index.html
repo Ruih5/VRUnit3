@@ -1,0 +1,56 @@
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+    <script src="script.js"></script>
+  </head>
+    <body >
+      <a-scene>
+        <a-plane color="brown" position="0 0 -5" rotation="-90 0 0" width="50" height="50"></a-plane>
+        <a-sky color="blue"></a-sky>
+
+      <a-entity id="snowman" position="0 1 -4">
+        <a-sphere position="0 0.5 -0.5" radius="1.25" color="white"></a-sphere>
+        <a-sphere position="0 2.25 -0.5" radius="1.05" color="white"></a-sphere>
+        <a-sphere position="0 3.5 -0.5" radius=".85" color="white"></a-sphere>
+        <a-sphere position="-0.25 3.5 0.25" radius=".15" color="black"></a-sphere>
+        <a-sphere position="0.25 3.5 0.25" radius=".15" color="black"></a-sphere>
+        <a-cone position="0 3.25 0.5"  rotation="90 0 0" color="tomato" height="0.5" radius-bottom=".1" radius-top="0.01"></a-cone>
+        <a-cylinder position="-1.25 2.75 -0.25" color="#A52A2A" rotation="0 0 60" height="2" radius="0.15"></a-cylinder>
+        <a-cylinder position="1.25 2.75 -0.25" color="#A52A2A" rotation="0 0 -60" height="2" radius="0.15"></a-cylinder>
+        </a-entity>
+        
+      <a-entity id="car" position="-4 1 0">
+        <a-box position="0 -0.3 0" width="3.4" height="1" depth="5.8"></a-box>
+        <a-box position="0 1 0.2" width="2.5" height="2" depth="3"></a-box>
+
+        <a-box position="0 0.7 -1.35" width="2.2" height="0.6" depth="0.1" color=pink></a-box>
+        <a-box position="0 0.7 1.75" width="2.2" height="0.6" depth="0.1" color=pink></a-box>
+
+        <a-box position="-1.28 0.7 -0.55" width="0.1" height="0.55" depth="1.1" color=pink></a-box>
+        <a-box position="-1.28 0.7 0.95" width="0.1" height="0.55" depth="1.1" color=pink></a-box>
+        <a-box position="1.28 0.7 -0.55" width="0.1" height="0.55" depth="1.1" color=pink></a-box>
+        <a-box position="1.28 0.7 0.95" width="0.1" height="0.55" depth="1.1" color=pink></a-box>
+
+        <a-box position="0 -0.55 -2.95" width="2.8" height="0.25" depth="0.2" color=pink></a-box>
+        <a-box position="0 -0.55 2.95" width="2.8" height="0.25" depth="0.2" color=pink></a-box>
+
+        <a-cylinder position="-1.8 -0.65 -1.8" radius="0.5" height="0.3" rotation="0 0 90" color="#111111"></a-cylinder>
+        <a-cylinder position="1.8 -0.65 -1.8" radius="0.5" height="0.3" rotation="0 0 90" color="#111111"></a-cylinder>
+        <a-cylinder position="-1.8 -0.65 1.8" radius="0.5" height="0.3" rotation="0 0 90" color="#111111"></a-cylinder>
+        <a-cylinder position="1.8 -0.65 1.8" radius="0.5" height="0.3" rotation="0 0 90" color="#111111"></a-cylinder>
+
+        <a-ring position="1.96 -0.65 -1.8" radius-inner="0.2" radius-outer="0.4" rotation="0 90 0" ></a-ring>
+        <a-ring position="-1.96 -0.65 -1.8" radius-inner="0.2" radius-outer="0.4" rotation="0 90 0" ></a-ring>
+        <a-ring position="-1.96 -0.65 1.8" radius-inner="0.2" radius-outer="0.4" rotation="0 90 0" ></a-ring>
+        <a-ring position="1.96 -0.65 1.8" radius-inner="0.2" radius-outer="0.4" rotation="0 90 0"></a-ring> </a-ring>
+        </a-entity>
+
+      </a-box>
+        <a-camera position="0 2 0">
+          <a-cursor></a-cursor>
+        </a-camera>
+        
+      </a-scene>
+
+    </body>
+</html>
