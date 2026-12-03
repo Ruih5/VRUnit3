@@ -1,0 +1,20 @@
+class Car{
+    constructor(x,y,z){
+        this.x=x;
+        this.y=y;
+        this.z;
+        this.dz=0.01;
+        this.obj=Car.cloneNode(true);
+        this.obj.addEventListener("click",()=>{
+            this.launch=true;
+        })
+        this.obj.setAttribute("position",{x:this.x,y:this.y,z:this.z});
+        scene.append(this.obj);
+    }
+    fly(){
+        if(this.launch){
+            this.y+=this.dz;
+            this.obj.setAttribute("position",{x:this.x,y:this.y,z:this.z});
+        }
+    }
+}
