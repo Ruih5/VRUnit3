@@ -7,6 +7,11 @@ window.addEventListener("DOMContentLoaded",function() {
   /* Challenge 1
      Add 10 new PotHole at random locations to the potholes array
   */
+ for(let i=0; i<20;i++){
+  let x=rnd(-20,20);
+  let z=rnd(-20,20);
+  potholes.push(new Pothole(x,z));
+ }
   
   setTimeout(loop,100);
 })
@@ -15,14 +20,18 @@ function loop(){
      Go through the potholes array.  If the distance between you and a 
      pothole is less than 1.7, set the camera's drop variable to true. 
   */
-
+ for(let p of potholes){
+  if(distance(p.obj ,camera)<1.7){
+    camera.drop = true;
+ }
+}
   if(camera.drop){
     camera.object3D.position.y -= 0.025;
   }
  
   window.requestAnimationFrame(loop);
-}
 
+}
 function distance(obj1,obj2){
   let x1 = obj1.object3D.position.x;
   let y1 = obj1.object3D.position.y;
